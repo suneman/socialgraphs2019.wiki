@@ -10,6 +10,9 @@ The class is taught flipped classroom style, where the the lecture and homework 
 * [Week 1: Introduction](http://nbviewer.ipython.org/github/suneman/socialgraphs2019/blob/master/lectures/Week1.ipynb). This week is all about getting started: Installing python, learning about Jupyter notebooks, and making sure that you're a relatively skilled python programmer. We also get started with NetworkX, the Python library for network analysis. In case the link below doesn't work, you can also see the file here on [github](https://github.com/suneman/socialgraphs2019/blob/master/lectures/Week1.ipynb), but the videos won't display properly.
   - ***Reading***: No serious reading today.
 
+* [Week 2: Networks I](http://nbviewer.ipython.org/github/suneman/socialgraphs2019/blob/master/lectures/Week2.ipynb?flush_cache=true). It's time to learn about networks. I have to admit that I love networks. I could talk about them for hours. And that's actually also what I'll be doing for today's lecture. Lots of info from me + some reading for you guys. I'll answer some important questions, such as "Why would anyone care about networks" and "How can you use Python to study networks". In case the link above doesn't work, you can also see the file here on [github](https://github.com/suneman/socialgraphs2019/blob/master/lectures/Week2.ipynb).
+  - ***Reading***: Reading. Chapter 1, 2, and 3 (section 3.1-3.7 ... the most important part is 3.1-3.4, so focus on that) of *Network Science*. You can find the entire book online [**here**](http://barabasi.com/networksciencebook/).
+
 
 
 
