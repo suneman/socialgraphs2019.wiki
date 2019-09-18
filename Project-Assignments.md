@@ -8,7 +8,7 @@ Here are some example datasets that it might be fun to work with
    * [Wookiepedia](http://starwars.wikia.com/wiki/Main_Page)
    * [Game of Thrones Wiki](http://gameofthrones.wikia.com/wiki/Game_of_Thrones_Wiki)
    * [Simpson's Wiki](http://simpsons.wikia.com/wiki/Simpsons_Wiki) or one of the other Simpson's wikis.
-   * [Bruce base](https://brucebase.wikispaces.com/)
+   * [Bruce base](http://brucebase.wikidot.com/.)
    * Etc, etc.
 * IMDb (networks of movies connected by actors), reviews of movies, movie durations, etc. For movie-datasets, also check out https://grouplens.org/datasets/movielens/latest/
 * [Wikileaks](https://wikileaks.org/index.en.html)
