@@ -18,6 +18,9 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 * [Week 3.1: Course page and Peer evaluations](http://nbviewer.ipython.org/github/suneman/socialgraphs2019/blob/master/lectures/AdminStuff.ipynb). I know you love working on the problems, growing, learning. But in order to get good grades, you also need to know how the class works. So check out this short notebook to get on top of the course homepage and our ***peer evaluation policy***. In case the link above doesn't work, you can also see the file here on [github](https://github.com/suneman/socialgraphs2019/blob/master/lectures/AdminStuff.ipynb)
 
+* [Week 4: Networks III, Revenge of the Data Scientist](http://nbviewer.ipython.org/github/suneman/socialgraphs2019/blob/master/lectures/Week4.ipynb). Today you will be getting your very own dataset from wikipedia. Working with real data is a pain in the a\*\*, and today you will experience this fact first hand. But you should, of course, be thanking me for providing this experience, since this is what the real world feels like. After your life at DTU no one will be giving you a nice, cleaned dataset that you can easily load into your favorite data structure. So I hope this experience will be valuable for you as you move through life after DTU. And I promise that you will never fear raw data again. As always, in case the link above doesn't work, you can also see the file here on [github](https://github.com/suneman/socialgraphs2019/blob/master/lectures/Week4.ipynb).
+  - ***Reading***: There's no reading today. You'll have enough to do with running regular expressions and other fun things.
+
 
 
 
