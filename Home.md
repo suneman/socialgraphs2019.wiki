@@ -4,6 +4,10 @@ Welcome to the wiki for the course [_Social graphs and interactions_ (02805)](ht
 
 The class is taught flipped classroom style, where the the lecture and homework elements of a course are reversed. You'll be able to view short video lectures before (or during) the class session, so in-class time can be devoted to exercises, projects, or discussions. Check out the *Before week 1* lecture to learn more.
 
+**Assignments**
+
+* [Assignment 1](https://github.com/suneman/socialgraphs2019/blob/master/assignments/Assignment1.ipynb).
+
 **Exercises**
 * [Before week 1](http://nbviewer.ipython.org/github/suneman/socialgraphs2019/blob/master/lectures/How_To_Take_This_Class.ipynb). Take a look at this page before you do anything. This class most likely works a little bit differently from other classes you've taken. The notebook explains pretty much everything - the rest will be explained during the lectures. In case the link doesn't work, you can also see the file here on [github](http://github.com/suneman/socialgraphs2019/blob/master/lectures/How_To_Take_This_Class.ipynb), but the videos won't display properly 
 
