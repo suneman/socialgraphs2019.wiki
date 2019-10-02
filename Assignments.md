@@ -1,14 +1,14 @@
 This page contains information about the assignments and final project. 
 # Timeline
 One important thing is (of course) when the various assignments are due. Below is an overview
-* [Assignment 1]()
+* [Assignment 1](https://github.com/suneman/socialgraphs2019/blob/master/assignments/Assignment1.ipynb)
   - *Posted*: During lecture 4.
-  - *Due*: 
-  - *Peergrading due*: 
-* [Assignment 2]()
+  - *Due*: (find this info in the assignment itself)
+  - *Peergrading due*: (one week after the handin time)
+* [Assignment 2](https://github.com/suneman/socialgraphs2019/blob/master/assignments/Assignment2.ipynb)
   - *Posted*: During lecture 8.
-  - *Due*: 
-  - *Peergrading due*:
+  - *Due*: (find this info in the assignment itself)
+  - *Peergrading due*: (one week after the handin time)
 
 
 # Assignment 1 & 2
