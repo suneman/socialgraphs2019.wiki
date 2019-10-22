@@ -31,5 +31,12 @@ The class is taught flipped classroom style, where the the lecture and homework 
 * [Week 6: NLTK I, Getting started with NLTK](http://nbviewer.ipython.org/github/suneman/socialgraphs2019/blob/master/lectures/Week6.ipynb). Ok. So we're changing gears. We've looked at the networks in Wikipedia. Now we'll put together the tools for working with the text. This first week is going to be a walk in the park (still feel bad for making you download all those politician pages) - so we'll just be installing the software, reading the book a bit, and solving some exercises. Easy-peasy. (Plus, if you're behind, today's light load makes it a nice day to catch up on everything else). As always, in case the link above doesn't work, you can also see the file here on [github](https://github.com/suneman/socialgraphs2018/blob/master/lectures/Week5.ipynb).
   - ***Reading***: Natural Language Processing with Python (NLPP) Chapter 1, Sections 1.1, 1.2, 1.3. (It's [free online](http://www.nltk.org/book/)) ***and*** NLPP Chapter 2.1 - 2.4. 
 
+* [Week 7: NLTK II, A mixed bag of useful tricks](http://nbviewer.ipython.org/github/suneman/socialgraphs2018/blob/master/lectures/Week7.ipynb). Now, let's get real and work with some language/text. I'm taking you through the dreaded chapter 3 of NLPP1e, talking about TF-IDF as a way to summarize what is important about a document, and we'll be getting into sentiment. 
+  - ***Reading I***: NLPP Chapter 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.9, and 3.10. It's not important that you go in depth with everything here - the key think is that you know that Chapter 3 of this book exists, and that it's a great place to return to if you're ever in need of an explanation of regular expressions, unicode, etc.
+  - ***Reading II***: Check out [the wikipedia page for TF-IDF](https://en.wikipedia.org/wiki/Tf%E2%80%93idf).
+  - ***Reading III***: [Temporal Patterns of Happiness and Information in a Global Social Network: Hedonometrics 
+and Twitter](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0026752) 
+  - ***Reading IV*** (*Optional*): Chapter 9 of the *Network Science Book*. 
+
 
 
