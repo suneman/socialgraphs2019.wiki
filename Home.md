@@ -39,4 +39,9 @@ and Twitter](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.00
   - ***Reading IV*** (*Optional*): Chapter 9 of the *Network Science Book*. 
 
 
+* [Week 8: NLTK III, Putting it all together with Twitter](http://nbviewer.ipython.org/github/suneman/socialgraphs2019/blob/master/lectures/Week8.ipynb). We continue to get get real with both language and text. But this time, we apply all of our knowledge to a brand-spanking new Twitter dataset. It's going to be fun! (Also, if you'd like, we actually show you how to download your own Twitter data, something that might be useful when you work on your project assignment).
+  - ***Reading***: [Temporal Patterns of Happiness and Information in a Global Social Network: Hedonometrics 
+and Twitter](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0026752) 
+
+
 
