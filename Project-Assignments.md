@@ -80,6 +80,12 @@ The notebook should contain your analysis and code. Please structure it into the
   - What went well?, 
   - What is still missing? What could be improved?, Why? 
 
+5. Contributions. Who did what?
+
+  - You should write (just briefly) which group member was the main responsible for which elements of the assignment. (I want you guys to understand every part of the assignment, but usually there is someone who took lead role on certain portions of the work. That’s what you should explain).
+
+  - It is **not** OK simply to write "All group members contributed equally".
+
 #### Some additional notes:
 Make sure that you use references when they're needed and follow academic standards.
 
